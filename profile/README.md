@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="../logo.jpg" width="200" alt="GwenLand">
+<img src="../logo.jpg" width="160" alt="GwenLand">
 
 # GwenLand
 
-**Precision are more valuable than speed.**
+**Building Source Available and Open Source software for AI, Engineers, Architects, and Researchers.**
 
 </div>
 
----
+<br>
 
 <table>
 <tr>
@@ -18,7 +18,7 @@
 
 GwenLand builds software for people who build things.
 
-We work across AI runtimes, machine learning systems, compilers, developer tools, desktop applications, UI libraries, and experimental research.
+We create source-available and open-source software across AI, machine learning, developer tools, compilers, desktop applications, UI systems, and experimental research.
 
 We care about **performance, simplicity, maintainability, and open collaboration**.
 
@@ -31,17 +31,28 @@ We care about **performance, simplicity, maintainability, and open collaboration
 ## What We Build
 
 <table>
-</td>
-
+<tr>
 <td width="50%">
 
 ### GwenLand AI
 
-Local-first AI infrastructure focused on efficient inference and accessible computing.
+Local-first AI infrastructure for efficient inference, experimentation, and accessible computing.
 
 `Rust` · `AI` · `Inference`
 
 **[View repository →](https://github.com/gwenland-org/gwenland-ai)**
+
+</td>
+
+<td width="50%">
+
+### GwenLand IDE
+
+A developer environment for building, experimenting with, and working alongside modern AI tooling.
+
+`Rust` · `Tauri` · `Developer Tools`
+
+**[View repository →](https://github.com/gwenland-org/gwenland-ide)**
 
 </td>
 </tr>
@@ -51,7 +62,7 @@ Local-first AI infrastructure focused on efficient inference and accessible comp
 
 ### GwenLand UI
 
-A design system and component library for building consistent GwenLand applications.
+A design system and component ecosystem for building consistent GwenLand applications.
 
 `React` · `TypeScript` · `UI`
 
@@ -61,13 +72,13 @@ A design system and component library for building consistent GwenLand applicati
 
 <td width="50%">
 
-### Research
+### GwenLand ADE
 
-Experiments, benchmarks, architectural studies, and engineering work behind our projects.
+Agentic Development Environtment, created for fast paced developer
 
-`Research` · `Benchmarks` · `Experiments`
+`Svelte` · `Tauri` · `Rust`
 
-**[Explore research →](https://gwenland.dev)**
+**[Explore research →](https://github.com/gwenland-org/gwenland-ade)**
 
 </td>
 </tr>
@@ -81,9 +92,9 @@ Experiments, benchmarks, architectural studies, and engineering work behind our 
 
 ### Philosophy
 
-> Precision are more valuable than speed.
+> Build it. Measure it. Understand why it works.
 
-Building source-available and open-source software for developers, researchers, and creators.
+We prefer measurable performance over assumptions, and documented decisions over unexplained abstractions.
 
 Not every experiment succeeds.
 
@@ -97,13 +108,28 @@ Not every experiment succeeds.
 
 ## Principles
 
-| | |
-|---|---|
-| **Performance** | Measure before optimizing. |
-| **Simplicity** | Avoid complexity that doesn't earn its place. |
-| **Maintainability** | Build systems that can survive their original authors. |
-| **Research** | Explore ideas, test assumptions, document results. |
-| **Open Collaboration** | Share useful work and make it easier to build upon. |
+<table>
+<tr>
+<td><strong>Performance</strong></td>
+<td>Measure before optimizing.</td>
+</tr>
+<tr>
+<td><strong>Simplicity</strong></td>
+<td>Avoid complexity that doesn't earn its place.</td>
+</tr>
+<tr>
+<td><strong>Maintainability</strong></td>
+<td>Build systems that can survive their original authors.</td>
+</tr>
+<tr>
+<td><strong>Research</strong></td>
+<td>Explore ideas, test assumptions, document results.</td>
+</tr>
+<tr>
+<td><strong>Open Collaboration</strong></td>
+<td>Share useful work and make it easier to build upon.</td>
+</tr>
+</table>
 
 <br>
 
@@ -111,33 +137,33 @@ Not every experiment succeeds.
 
 <table>
 <tr>
-<td align="center">
+<td width="33%" align="center">
 
-**Projects**
+### Projects
 
 Explore what we're building.
 
-[View projects →](#)
+**[View projects →](#)**
 
 </td>
 
-<td align="center">
+<td width="33%" align="center">
 
-**Research**
+### Research
 
 Read experiments, benchmarks, and architectural work.
 
-[Explore research →](#)
+**[Explore research →](#)**
 
 </td>
 
-<td align="center">
+<td width="33%" align="center">
 
-**Contribute**
+### Contribute
 
 Build, discuss, test, or improve something with us.
 
-[Contribute →](#)
+**[Contribute →](#)**
 
 </td>
 </tr>
@@ -149,7 +175,7 @@ Build, discuss, test, or improve something with us.
 
 **Built in public. One decision at a time.**
 
-<br>
+<br><br>
 
 [Projects](#) · [Research](#) · [Discussions](#) · [Contributing](#)
 
