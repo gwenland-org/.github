@@ -31,17 +31,6 @@ We care about **performance, simplicity, maintainability, and open collaboration
 ## What We Build
 
 <table>
-<tr>
-<td width="50%">
-
-### gljax
-
-Machine learning compiler infrastructure designed around composability, performance, and long-term extensibility.
-
-`Rust` · `Compiler` · `ML`
-
-**[View repository →](#)**
-
 </td>
 
 <td width="50%">
@@ -52,7 +41,7 @@ Local-first AI infrastructure focused on efficient inference and accessible comp
 
 `Rust` · `AI` · `Inference`
 
-**[View repository →](#)**
+**[View repository →](https://github.com/gwenland-org/gwenland-ai)**
 
 </td>
 </tr>
@@ -66,7 +55,7 @@ A design system and component library for building consistent GwenLand applicati
 
 `React` · `TypeScript` · `UI`
 
-**[View repository →](#)**
+**[View repository →](https://github.com/gwenland-org/gwenland-ui)**
 
 </td>
 
@@ -78,7 +67,7 @@ Experiments, benchmarks, architectural studies, and engineering work behind our 
 
 `Research` · `Benchmarks` · `Experiments`
 
-**[Explore research →](#)**
+**[Explore research →](https://gwenland.dev)**
 
 </td>
 </tr>
